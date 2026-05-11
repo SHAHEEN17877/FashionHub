@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
+
+  <title>FashionHub Signup</title>
+
+  <link
+    rel="stylesheet"
+    href="/css/auth.css"
+  />
+
+</head>
+
+<body>
+
+  <div class="auth-container">
+
+    <div class="auth-box">
+
+      <h1>FASHIONHUB</h1>
+
+      <p>
+        CREATE ACCOUNT
+      </p>
+
+      <form
+        action="/signup"
+        method="post"
+      >
+
+        <input
+          type="text"
+          name="name"
+          placeholder="ENTER NAME"
+          required
+        />
+
+        <input
+          type="email"
+          name="email"
+          placeholder="ENTER EMAIL"
+          required
+        />
+
+        <input
+          type="password"
+          name="password"
+          placeholder="ENTER PASSWORD"
+          required
+        />
+
+        <button type="submit">
+          SIGNUP
+        </button>
+
+      </form>
+
+      <p class="bottom-text">
+
+        ALREADY HAVE ACCOUNT?
+
+        <a href="/login">
+          LOGIN
+        </a>
+
+      </p>
+
+    </div>
+
+  </div>
+
+</body>
+</html>
